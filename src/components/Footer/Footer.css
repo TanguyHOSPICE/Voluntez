@@ -1,0 +1,31 @@
+#root>.profile_container,
+#root>.signIn_container,
+#root>.signUp_container,
+#root>.emailValidation {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+
+footer {
+    overflow: hidden;
+    bottom: 0;
+    flex-grow: 1;
+}
+
+.circle {
+    height: 200px;
+    width: 200px;
+    background-color: #ffc300;
+    border-radius: 50%;
+    position: relative;
+    left: 300px;
+    top: 100px;
+    margin-top: -80px;
+}

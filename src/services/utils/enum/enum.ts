@@ -1,0 +1,100 @@
+export enum EnumRelationType {
+	TASK,
+	EVENT,
+}
+
+export enum EnumUHAStatus {
+	ACCEPTED,
+	REFUSED,
+	IN_PROGRESS,
+}
+
+export enum EnumEventStatus {
+	COMING_SOON,
+	IN_PROGRESS,
+	FINISHED,
+}
+
+export enum EnumNotification {
+	EVENT,
+	TASK,
+	MESSAGE,
+	NONE,
+}
+
+export enum EnumParticipation {
+	PENDING,
+	VALIDATED,
+	REFUSED,
+}
+
+export enum EnumRole {
+	ORGANIZER,
+	MEMBER,
+	ADMIN,
+	VOLUNTEER, //! Ne peut pas être attribué aux associations
+}
+
+export enum EnumMedals {
+	GOLD,
+	SILVER,
+	COPPER,
+	NONE,
+}
+
+export enum EnumType {
+	SPORTS,
+	CULTURE,
+	NONE,
+}
+
+export enum EnumUserStatus {
+	PENDING_EMAIL,
+	VALIDATED_EMAIL,
+	COMPLETED_PROFILE,
+}
+
+export enum EnumTask {
+	CLEANING,
+	SECURITY,
+	TICKETING,
+	RESTAURANT,
+	BAR,
+	INSTALLATION,
+}
+
+export enum EnumSkill {
+	// *** Cleaning
+	CLEAN_SURFACES,
+	SORT_WASTE,
+	KNOW_HS_RULES, //KNOW_HYGIENE_AND_SAFETY_RULES
+	// *** Security
+	MON_PEOPLE_PLCS, //MONITOR_PEOPLE_AND_PLACES
+	CHECK_PEOPLE,
+	INTERV_INC_ALERT_ES, //INTERVENE_IN_CASE_OF_INCIDENT_AND_ALERT_EMERGENCY_SERVICES
+	// *** Ticketing
+	WELCOME_PUBLIC,
+	PROC_CTRL_PAY, //PROCESS AND CONTROL PAYMENTS
+	LANG_SPEAKER, //ENGLISH SPEAKER? OR ANOTHER LANGUAGE
+	//  *** Restaurant/Bar
+	COLLECT_MONEY,
+	PREP_SERV_BEV, //PREPARE_AND_SERVE_SIMPLE_BEVERAGE
+	EFFICIENCY,
+	SERVE_TABLE, //SERVE AT TABLE
+	SERVE_COUNTER, //  SERVING BEHIND A COUNTER
+	PREP_DISHES, // PREPARE SIMPLE DISHES
+	TAKE_ORDERS,
+	// *** Installation
+	KNOW_HGN_RULES, // KNOW HYGIENE AND SAFETY RULES
+	CARRY_LOADS,
+	USE_TOOLS,
+	KNOW_SAFETY_RULES,
+	// *** Default
+	NONE,
+}
+
+export enum EnumAssociationStatus {
+	VALIDATED,
+	REFUSED,
+	PENDING,
+}
